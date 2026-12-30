@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ربط رسائل البنك · ميزانيتي</title><link rel="stylesheet" href="style.css">
 <style>
-.lead{font-size:17px}
+.lead{font-size:17px}nav{flex-wrap:wrap}
 .note{background:#FFF6DD;border:1px solid #F2D58A;border-radius:14px;padding:12px 16px;font-size:15px;margin:18px 0}
 .ok{background:#E6F7F1;border-color:#9ADFC6}
 .step{display:flex;gap:22px;align-items:flex-start;background:#fff;border:1px solid #e9e3ff;border-radius:22px;padding:20px;margin:22px 0}
@@ -10,7 +10,7 @@
 .num{display:inline-flex;width:30px;height:30px;border-radius:50%;background:#5B3DF5;color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:15px;margin-left:8px}
 .step h2{margin:0 0 6px;font-size:19px;display:flex;align-items:center}
 .step p{margin:6px 0;font-size:15.5px}
-b.k{background:#EEE9FF;border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
+.download{display:inline-block;background:#5B3DF5;color:#fff!important;padding:12px 18px;border-radius:12px;text-decoration:none;font-weight:700;line-height:1.5}.download:focus-visible{outline:3px solid #D9F56A;outline-offset:3px}.test-message{font-family:monospace;background:#EEE9FF;padding:10px;border-radius:8px;text-align:left;overflow-wrap:anywhere}.step .txt{overflow-wrap:anywhere}b.k{background:#EEE9FF;border-radius:6px;padding:0 6px;font-weight:600;white-space:nowrap}
 .phone{width:200px;flex:none;background:#111;border-radius:30px;padding:9px;box-shadow:0 6px 18px rgba(40,20,90,.15)}
 .scr{background:#1c1c1e;border-radius:22px;height:330px;overflow:hidden;color:#fff;font-size:12.5px;padding:12px 10px;position:relative;line-height:1.5}
 .scr .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;color:#ddd;font-size:11.5px}
@@ -31,11 +31,70 @@ b.k{background:#EEE9FF;border-radius:6px;padding:0 6px;font-weight:600;white-spa
 <nav><a href="index.html">ميزانيتي</a><a href="privacy.html">الخصوصية</a><a href="sms-setup.html">ربط الرسائل</a><a href="support.html">الدعم</a></nav>
 
 <h1>ربط رسائل البنك تلقائياً</h1>
-<p class="muted">دليل للمختبرين · إعداد لمرة واحدة، 3 دقائق تقريباً</p>
-<p class="lead">نجهّز في تطبيق <b>«الاختصارات»</b> من Apple أتمتة صغيرة: كل ما وصلتك رسالة من البنك، يرسل الجوال نصها إلى ميزانيتي فيسجّل العملية وحده. <b>ما نحتاج أي اختصار جاهز من رابط.</b></p>
+<p class="muted">دليل إعداد الربط للمستخدمين · إعداد لمرة واحدة</p>
+<p class="lead">ميزانيتي لا يقرأ صندوق الرسائل. عند تفعيل الربط، يمرّر تطبيق «الاختصارات» النص من الإشعارات أو الرسائل التي تسمح بها، ويحلله ميزانيتي على جهازك لتسجيل العمليات المدعومة.</p>
+<div class="note ok"><b>اختر طريقة الربط حسب جهازك:</b><br>
+<a href="#ios27">iOS 27 فأحدث: الاختصار الجاهز</a> · <a href="#legacy">الإصدارات الأقدم: الإعداد اليدوي</a>.</div>
 
-<div class="note"><b>ضغطت «ثبّت الاختصار» داخل التطبيق ولقيت «Unknown Action»؟</b> هذا خلل في هذه النسخة التجريبية، وبنصلّحه في التحديث الجاي. احذف ذاك الاختصار: افتح «الاختصارات» ← تبويب <b class="k">الاختصارات</b> ← اضغط مطولاً على <b class="k">Meezaniyati</b> ← <b class="k">حذف</b>. وإذا سويت أتمتة قبل تستخدمه، احذفها كمان، ثم اتبع الخطوات تحت.</div>
+<section id="ios27" aria-labelledby="ios27-title">
+<h2 id="ios27-title">الربط السريع على iOS 27 فأحدث</h2>
+<p>افتح ميزانيتي مرة واحدة قبل البدء. في الإصدار الذي يدعم الربط الجديد (1.7، Build 12 فأحدث)، يظهر زر «ثبّت الاختصار الجاهز» في صفحة <b>المزيد ← ربط الرسائل تلقائياً</b>. إذا لم يظهر، حدّث التطبيق متى توفر التحديث.</p>
 
+<div class="step">
+  <div class="txt">
+    <h2><span class="num">1</span>ثبّت الاختصار الجاهز</h2>
+    <p>اضغط زر التثبيت داخل ميزانيتي أو افتح الرابط التالي من آيفونك. في تطبيق «الاختصارات» اضغط إضافة الاختصار (Add Shortcut).</p>
+    <p><a class="download" href="https://www.icloud.com/shortcuts/e4f4a512e9cf4256b48f2ef4d40983cd">أضف اختصار ميزانيتي · iCloud</a></p>
+    <p class="muted">إذا كان لديك إعداد سابق، عطّل الأتمتة القديمة لتجنّب التشغيل مرتين. لا يلزم إدخال اسم كل بنك.</p>
+  </div>
+  <div><div class="phone"><div class="scr">
+    <div class="top"><span>9:41</span><span>●●●</span></div>
+    <h4>ربط الرسائل تلقائياً</h4>
+    <div class="row"><span>ميزانيتي</span><small>iOS 27</small></div>
+    <div class="btn hl">ثبّت الاختصار الجاهز</div>
+    <div class="row"><span>إضافة الاختصار</span><small>Add Shortcut</small></div>
+  </div></div><div class="cap">رسم توضيحي</div></div>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <h2><span class="num">2</span>فعّل أتمتة الإشعارات</h2>
+    <p>افتح الاختصار «ميزانيتي - الربط التلقائي iOS27» للتحرير. تأكد أن الأتمتة تبدأ باستلام إشعار من تطبيق <b class="k">Messages</b> (وليس مشغّل Message القديم).</p>
+    <p>اضغط السهم بجانب Messages لعرض إعدادات الأتمتة، ثم فعّل <b class="k" dir="ltr">Enabled</b> وعطّل <b class="k" dir="ltr">Confirm Before Run</b>. يمكنك إيقاف <b dir="ltr">Show When Run</b> داخل إجراء «سجّل رسالة بنكية» حتى يعمل دون نافذة كل مرة.</p>
+    <p>احفظ الاختصار بالرجوع. إذا أردت تقليل تمرير الرسائل الشخصية، استخدم Add Filter لاختيار نص يطابق رسائل معاملاتك مثل SAR أو ر.س عندما يظهر هذا الخيار. قد يفوّت الفلتر رسائل لا تحتوي الكلمة.</p>
+  </div>
+  <div><div class="phone" dir="ltr"><div class="scr">
+    <div class="top"><span>‹ Back</span><span>●●●</span></div>
+    <div class="row" style="display:block">When I receive a notification from<br><span class="chip">Messages</span> <span style="color:#7cc0ff">⌄</span></div>
+    <div class="row hl"><span>Enabled</span><span style="color:#7be398">● ON</span></div>
+    <div class="row"><span>Confirm Before Run</span><small>OFF</small></div>
+    <div class="row" dir="rtl" style="display:block">سجّل رسالة بنكية<br><span class="chip">Shortcut Input</span></div>
+    <div class="row"><span>Show When Run</span><small>OFF</small></div>
+  </div></div><div class="cap">رسم توضيحي للإعدادات</div></div>
+</div>
+
+<div class="step">
+  <div class="txt">
+    <h2><span class="num">3</span>اختبر وصول الرسالة</h2>
+    <p>لا تضغط ▶ لتشغيل الاختصار يدوياً؛ عندها لا توجد رسالة واردة وقد يظهر تنبيه «وصلت رسالة فارغة».</p>
+    <p>في Build 12 فأحدث، اطلب من شخص تثق به إرسال الرسالة التجريبية التالية إلى جوالك (إن أضفت فلتر محتوى، اجعل رسالة الاختبار تطابقه أو عطّله مؤقتاً):</p>
+    <div class="test-message" dir="ltr">MEEZ-TEST: test</div>
+    <p>ثم افتح «المزيد ← ربط الرسائل تلقائياً» وتأكد من وصول الاختبار. مع أول رسالة بنكية مدعومة، راجع المبلغ والحركة في التطبيق. سجل الربط يوضّح التسجيل أو التكرار أو الحاجة للمراجعة.</p>
+  </div>
+  <div><div class="phone"><div class="scr">
+    <div class="top"><span>9:41</span><span>●●●</span></div>
+    <h4>ربط الرسائل تلقائياً</h4>
+    <div class="row hl"><span>وصلت رسالة</span><span style="color:#7be398">✓</span></div>
+    <div class="row"><span>آخر ما وصل عبر الربط</span></div>
+    <div class="row"><small>تحقق من الحركة بعد وصول رسالة البنك</small></div>
+  </div></div><div class="cap">رسم توضيحي</div></div>
+</div>
+<div class="note"><b>خصوصيتك:</b> مع أتمتة إشعارات Messages دون فلتر قد يمرّر iOS إشعارات رسائل غير بنكية أيضاً. تتم محاولة تحليلها على جهازك؛ لا تمنح الأتمتة التطبيق صلاحية قراءة سجل الرسائل. يمكنك تضييق الفلتر أو تعطيلها من تطبيق الاختصارات في أي وقت. <a href="privacy.html">سياسة الخصوصية</a>.</div>
+</section>
+
+<section id="legacy" aria-labelledby="legacy-title">
+<h2 id="legacy-title">الإعداد اليدوي للإصدارات الأقدم</h2>
+<p>على إصدارات iOS التي لا تدعم أتمتة الإشعارات الجديدة، استخدم مشغّل «رسالة» إذا توفر. قد تختلف واجهة الاختصارات أو طريقة تمرير النص حسب إصدار iOS. إذا لم يصل النص، استخدم لصق الرسالة يدوياً في ميزانيتي أو حدّث التطبيق وiOS عند توفر التحديث المناسب.</p>
 <div class="step">
   <div class="txt">
     <h2><span class="num">1</span>افتح «الاختصارات» ← «الأتمتة»</h2>
@@ -72,7 +131,7 @@ b.k{background:#EEE9FF;border-radius:6px;padding:0 6px;font-weight:600;white-spa
     <h2><span class="num">3</span>حدّد رسائل البنك</h2>
     <p><b>الأسهل:</b> اضغط <b class="k">تحتوي الرسالة على</b> واكتب <b class="k">SAR</b>، وهي كلمة تتكرر في أغلب رسائل البنوك. إذا رسائل بنكك تكتب المبلغ بـ <b class="k">ر.س</b> فاكتبها بدلها.</p>
     <p>أو اضغط <b class="k">المرسل</b> واختر بنكك إذا ظهر في القائمة.</p>
-    <p class="muted">لا تقلق من الرسائل الثانية: ميزانيتي يتجاهل رموز التحقق والدعايات تلقائياً.</p>
+    <p class="muted">اختيار كلمة خاصة بالمعاملات أو مرسل البنك يقلل تمرير الرسائل غير البنكية. قد لا تتطابق جميع الرسائل مع الفلتر.</p>
   </div>
   <div><div class="phone"><div class="scr">
     <div class="top"><span>‹ رجوع</span><span>رسالة</span></div>
@@ -130,13 +189,16 @@ b.k{background:#EEE9FF;border-radius:6px;padding:0 6px;font-weight:600;white-spa
 
 <div class="note ok"><b>خلصت!</b> مع أول رسالة بنكية توصلك، تظهر العملية في الرئيسية، وتتحول بطاقة «لم تصل رسالة عبر الربط بعد» في صفحة <b>المزيد ← ربط الرسائل تلقائياً</b> إلى ✓.<br>
 إذا سألك الجوال أول مرة «هل تسمح بتشغيل ميزانيتي؟»، اختر <b>السماح دائماً</b>.<br>
-تجاهل زر «افحص الاتصال» داخل التطبيق في هذه النسخة، لأنه يعتمد على الاختصار القديم.</div>
+إذا لم يظهر نجاح الربط، انتظر رسالة واردة فعلية وتحقق من تمرير نصها. التشغيل اليدوي للاختصار دون رسالة لا يختبر الربط.</div>
 
+</section>
 <h2>ما زالت ما تتسجّل؟</h2>
 <ul>
-<li>تأكد إن الأتمتة <b>مفعّلة</b> في تبويب الأتمتة، وإنها على «تشغيل فوراً».</li>
+<li>تأكد أن الأتمتة <b>مفعّلة</b> وأن التأكيد قبل التشغيل معطّل.</li>
+<li>على iOS 27، تأكد من أن المشغّل هو استلام إشعار من Messages، وأن إشعارات الرسائل مفعّلة. عطّل أي أتمتة قديمة مكررة.</li>
+<li>إذا ظهر «Unknown Action»، افتح ميزانيتي أولاً وتأكد أنك ثبّت أحدث إصدار ثم أعد استيراد الاختصار؛ إن استمرت المشكلة، استخدم اللصق اليدوي.</li>
 <li>افتح رسالة البنك وتأكد إنها تحتوي فعلاً الكلمة اللي كتبتها (SAR أو ر.س).</li>
 <li>تقدر دائماً تضيف أي رسالة يدوياً: انسخها، ثم اضغط <b>لصق</b> في الرئيسية.</li>
-<li>راسلنا مع صورة: <a href="mailto:opulentnomadsa@gmail.com">opulentnomadsa@gmail.com</a></li>
+<li>راسلنا مع صورة بعد إخفاء معلوماتك المالية: <a href="mailto:opulentnomadsa@gmail.com">opulentnomadsa@gmail.com</a></li>
 </ul>
 </body></html>
